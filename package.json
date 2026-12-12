@@ -35,14 +35,14 @@
 		"deploy:production": "wrangler deploy worker.ts --env production"
 	},
 	"dependencies": {
-		"@better-auth/drizzle-adapter": "^1.7.5",
-		"@lucide/svelte": "1.49.0",
+		"@better-auth/drizzle-adapter": "^1.7.30",
+		"@lucide/svelte": "1.89.0",
 		"@pushforge/builder": "2.0.5",
 		"aws4fetch": "^1.0.20",
-		"better-auth": "^1.7.5",
-		"drizzle-orm": "^0.45.2",
+		"better-auth": "^1.7.30",
+		"drizzle-orm": "^0.45.4",
 		"uqr": "0.1.3",
-		"valibot": "^1.5.0"
+		"valibot": "^1.6.0"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
