@@ -76,7 +76,7 @@ jobs:
 
       - name: SonarCloud scan
         if: ${{ env.SONAR_TOKEN != '' }}
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
 
       - name: Build
         run: pnpm run build
